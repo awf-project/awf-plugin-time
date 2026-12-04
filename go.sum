@@ -8,6 +8,8 @@ github.com/awf-project/cli v0.11.10 h1:rUK0ceu8IyM/Zz+g4OAhQXuoHYctBXw0foa/3mmB9
 github.com/awf-project/cli v0.11.10/go.mod h1:5Y0eoK+GBvL8rzhbBDkcvWxXdtNvJwTpCVL+CsrNjvo=
 github.com/awf-project/cli v0.12.1 h1:v0Ul2nUQWq/7fAKBRM13f8RAtnMTkBwtz2NuehFlBhU=
 github.com/awf-project/cli v0.12.1/go.mod h1:NGrSZE+3ySF12cgt3Eo9TSQMbyrnclL6HyaxgpJlAVM=
+github.com/awf-project/cli v0.13.0 h1:H35tW15Auo/w6o4J6D6XGPG9jEIUASgYsOsVv+1WLoc=
+github.com/awf-project/cli v0.13.0/go.mod h1:UONGR2yk791zVBwA22vpbDuZ1IHE9vBLITdjCxjIyBc=
 github.com/bufbuild/protocompile v0.14.1 h1:iA73zAf/fyljNjQKwYzUHD6AD4R8KMasmwa/FBatYVw=
 github.com/bufbuild/protocompile v0.14.1/go.mod h1:ppVdAIhbr2H8asPk6k4pY7t9zB1OU5DoEw9xY/FUi1c=
 github.com/cespare/xxhash/v2 v2.3.0 h1:UL815xU9SqsFlibzuggzjXhog7bL6oX9BbNZnL2UFvs=
@@ -123,6 +125,8 @@ google.golang.org/genproto/googleapis/rpc v0.0.0-20260401024825-9d38bb4040a9 h1:
 google.golang.org/genproto/googleapis/rpc v0.0.0-20260401024825-9d38bb4040a9/go.mod h1:4Hqkh8ycfw05ld/3BWL7rJOSfebL2Q+DVDeRgYgxUU8=
 google.golang.org/genproto/googleapis/rpc v0.0.0-20261110000943-09e21b237f2c h1:XXChExL+Tm7Ubp0x0VXUEncPLHrkXIgoVWqnxmKNbAA=
 google.golang.org/genproto/googleapis/rpc v0.0.0-20261110000943-09e21b237f2c/go.mod h1:OaIUM3+LpYcK2GXM4FTmhWoIq371Owdr+Cc7/BsYHHc=
+google.golang.org/genproto/googleapis/rpc v0.0.0-20261202194610-22e8acf14972 h1:+HvG6t+1Owr+0YLuHo6vnpgP1MvAqlpovMQ2QIMKNsg=
+google.golang.org/genproto/googleapis/rpc v0.0.0-20261202194610-22e8acf14972/go.mod h1:OaIUM3+LpYcK2GXM4FTmhWoIq371Owdr+Cc7/BsYHHc=
 google.golang.org/grpc v1.79.3 h1:sybAEdRIEtvcD68Gx7dmnwjZKlyfuc61Dyo9pGXXkKE=
 google.golang.org/grpc v1.79.3/go.mod h1:KmT0Kjez+0dde/v2j9vzwoAScgEPx/Bw1CYChhHLrHQ=
 google.golang.org/grpc v1.80.0 h1:Xr6m2WmWZLETvUNvIUmeD5OAagMw3FiKmMlTdViWsHM=
