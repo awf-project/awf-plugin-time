@@ -10,6 +10,8 @@ github.com/awf-project/cli v0.12.1 h1:v0Ul2nUQWq/7fAKBRM13f8RAtnMTkBwtz2NuehFlBh
 github.com/awf-project/cli v0.12.1/go.mod h1:NGrSZE+3ySF12cgt3Eo9TSQMbyrnclL6HyaxgpJlAVM=
 github.com/awf-project/cli v0.13.0 h1:H35tW15Auo/w6o4J6D6XGPG9jEIUASgYsOsVv+1WLoc=
 github.com/awf-project/cli v0.13.0/go.mod h1:UONGR2yk791zVBwA22vpbDuZ1IHE9vBLITdjCxjIyBc=
+github.com/awf-project/cli v0.13.1 h1:d04Iv00+oPldbjyBFYZkfyPFvXn5XOHy9HW7ZaaRqvI=
+github.com/awf-project/cli v0.13.1/go.mod h1:0fnJCMJSokMIqn/03SjBuRL/thPq30F3yW0AaJ0q54Y=
 github.com/bufbuild/protocompile v0.14.1 h1:iA73zAf/fyljNjQKwYzUHD6AD4R8KMasmwa/FBatYVw=
 github.com/bufbuild/protocompile v0.14.1/go.mod h1:ppVdAIhbr2H8asPk6k4pY7t9zB1OU5DoEw9xY/FUi1c=
 github.com/cespare/xxhash/v2 v2.3.0 h1:UL815xU9SqsFlibzuggzjXhog7bL6oX9BbNZnL2UFvs=

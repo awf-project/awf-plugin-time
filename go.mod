@@ -3,7 +3,7 @@ module github.com/awf-project/awf-plugin-time
 go 1.26.10
 
 require (
-	github.com/awf-project/cli v0.13.0
+	github.com/awf-project/cli v0.13.1
 	github.com/stretchr/testify v1.12.1
 )
 
